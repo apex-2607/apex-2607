@@ -1,17 +1,29 @@
 ## Hi, I'm Alok SIngh 👋
 
-I'm a final-year M.Sc. Biotechnology student specializing in computational
-biology and bioinformatics. I build reproducible pipelines for RNA-seq,
-proteomics, and whole-genome sequencing.
 
-**What I work on:**
-- 🧬 RNA-seq differential expression (DESeq2, edgeR, clusterProfiler)
-- 🔬 LC-MS/MS proteomics (MaxQuant, Perseus, limma)
-- 🧪 WGS variant calling (BWA-MEM2, GATK, SnpEff)
-- ⚙️ Workflow automation (Snakemake, Conda, HPC/SLURM)
+I'm a final-year M.Sc. Biotechnology student working at the intersection
+of wet lab biology and computational analysis. I can design and run an
+experiment at the bench, extract the data, and then build the full
+bioinformatics pipeline to analyze it, end to end.
 
-**Dissertation:** Transcriptomic & proteomic profiling of *Fusarium solani*
-to identify secreted protease candidates
+### 🧬 Bioinformatics & Computational
+- RNA-seq differential expression (DESeq2, edgeR, clusterProfiler)
+- LC-MS/MS proteomics (MaxQuant, Perseus, limma)
+- WGS variant calling (BWA-MEM2, GATK, SnpEff)
+- Workflow automation (Snakemake, Conda, HPC/SLURM)
+- Languages: R · Python · Linux/Bash
+
+### 🔬 Wet Lab & Experimental
+- Molecular biology: DNA/RNA extraction, PCR, gel electrophoresis,
+  Western blotting, cloning
+- Cell culture: mammalian, microbial, aseptic technique
+- Plant tissue culture: micropropagation, callus & shoot culture
+- Protein work: extraction, quantification, SDS-PAGE
+
+### 📌 Dissertation
+Transcriptomic & proteomic profiling of *Fusarium solani* —
+identifying secreted protease candidates using multi-omics analysis,
+combining wet lab sample preparation with computational pipeline work.
 
 **Languages & Tools:**
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r)
